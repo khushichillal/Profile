@@ -30,8 +30,12 @@
 
 ### 📊 Live GitHub Activity
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Khushichillal&show_icons=true&bg_color=0D1117&title_color=39C5BB&icon_color=00F5D4&text_color=E0F7FA&border_color=39C5BB&hide_border=false" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushichillal&layout=compact&bg_color=0D1117&title_color=39C5BB&text_color=E0F7FA&border_color=39C5BB&hide_border=false" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Khushichillal&theme=github_dark" />
+</div>
+
+<div align="center">
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Khushichillal&theme=github_dark" />
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Khushichillal&theme=github_dark" />
 </div>
 
 <div align="center">
