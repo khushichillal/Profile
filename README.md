@@ -4,57 +4,7 @@
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=39C5BB&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Khushi+Chillal+%F0%9F%91%8B;AI+%26+ML+Engineering+Student+%F0%9F%A4%96;Building+Intelligent+Systems+%26+Chatbots;Exploring+Data%2C+Code+%26+Deep+Learning" alt="Typing SVG" />
   </a>
-</div>
-
-from PIL import Image, ImageEnhance
-
-IMAGE_PATH = "108000.jpg"
-OUTPUT_TXT = "lily_ascii.txt"
-WIDTH = 78  # Good width for GitHub README code blocks
-CHARS = " .:-=+*#%@"  # Dark -> bright
-
-img = Image.open(IMAGE_PATH).convert("L")  # Grayscale
-
-# Boost contrast slightly so the petals stand out against the dark background
-img = ImageEnhance.Contrast(img).enhance(1.4)
-img = ImageEnhance.Brightness(img).enhance(1.15)
-
-# Account for terminal/monospace character aspect ratio (~0.55 height-to-width)
-orig_w, orig_h = img.size
-height = max(1, int((orig_h / orig_w) * WIDTH * 0.55))
-img = img.resize((WIDTH, height), Image.Resampling.LANCZOS)
-
-pixels = img.load()
-lines = []
-
-for y in range(height):
-    row = []
-    for x in range(WIDTH):
-        val = pixels[x, y]
-        # Push very dark background pixels to space for a cleaner bloom
-        if val < 28:
-            row.append(" ")
-        else:
-            idx = min(len(CHARS) - 1, int((val / 255) * (len(CHARS) - 1)))
-            row.append(CHARS[idx])
-    # Trim trailing spaces on each line
-    lines.append("".join(row).rstrip())
-
-# Trim empty top/bottom lines
-while lines and lines[0] == "":
-    lines.pop(0)
-while lines and lines[-1] == "":
-    lines.pop()
-
-art = "\n".join(lines)
-with open(OUTPUT_TXT, "w", encoding="utf-8") as f:
-    f.write(art)
-
-print(art)
-print(f"\nSaved to {OUTPUT_TXT}")
-
-
-       
+</div> 
 ---
 
 ### ⚡ About Me
