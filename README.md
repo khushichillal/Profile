@@ -30,22 +30,22 @@
 
 ### 📊 Live GitHub Activity
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&bg_color=0D1117&title_color=39C5BB&icon_color=00F5D4&text_color=E0F7FA&border_color=39C5BB&hide_border=false" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&bg_color=0D1117&title_color=39C5BB&text_color=E0F7FA&border_color=39C5BB&hide_border=false" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Khushichillal&show_icons=true&bg_color=0D1117&title_color=39C5BB&icon_color=00F5D4&text_color=E0F7FA&border_color=39C5BB&hide_border=false" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushichillal&layout=compact&bg_color=0D1117&title_color=39C5BB&text_color=E0F7FA&border_color=39C5BB&hide_border=false" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&background=0D1117&border=39C5BB&ring=00F5D4&fire=FF4D94&currStreakLabel=39C5BB&sideLabels=E0F7FA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=80CBC4" />
+  <img src="https://streak-stats.demolab.com?user=Khushichillal&background=0D1117&border=39C5BB&ring=00F5D4&fire=FF4D94&currStreakLabel=39C5BB&sideLabels=E0F7FA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=80CBC4" />
 </div>
 
 ---
 
 ### 🌐 Connect With Me
 <div align="left">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/khushi-c-710a5b331/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=39C5BB" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:khushichillal@gmail.com">
     <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FF4D94" />
   </a>
 </div>
